@@ -22,7 +22,7 @@ const STORE_CONFIG = {
   weekendNotice: "假日暫停線上點餐，請於上課日 12:30 前訂購，或直接至 503 班洽詢。",
 
   // 6. 測試開關：如果妳在 12:30 之後要自己測試下單，先改成 true，測完記得改回 false！
-  debugIgnoreCutoff: false
+  debugIgnoreCutoff: true
 };
 
 // ==========================================
