@@ -1,0 +1,23 @@
+:root {
+  /* 復古早餐店點菜單色票 */
+  --bg-page: #EFECE4;         /* 外圍桌面暖灰米 */
+  --bg-paper: #FAF8F2;        /* 點菜單紙張色 */
+  --bg-tint: #F1EDE2;         /* 表頭與重點淺底 */
+
+  --ink-primary: #1F2622;     /* 主墨色（非純黑） */
+  --ink-secondary: #535C56;   /* 次要說明文字 */
+  --ink-muted: #848C86;       /* 淡提示字 */
+
+  --accent-green: #2F5D46;    /* 復古印刷深綠（表格主色） */
+  --accent-red: #C63D2F;      /* 結單印章／重點紅 */
+  --accent-red-bg: #FDF1EF;   /* 鎖單警告淺紅底 */
+
+  --border-strong: 2px solid #2F5D46;
+  --border-thin: 1px solid #C8C3B5;
+  --border-dashed: 1px dashed #B5AFA0;
+
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --radius: 0px;              /* 絕對直角，拒絕罐頭大圓角 */
+}
