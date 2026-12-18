@@ -7,7 +7,7 @@ const STORE_CONFIG = {
   gasUrl: "https://script.google.com/macros/s/AKfycbwc5EjbiO6l9FdF6hplUrimNsX8k-GtvNpZ04IPL-3bWe9-UV09lWVp9-2rJi3e32iZYQ/exec",
 
   // 2. 網頁標題與副標題
-  title: "晨間早餐代訂點菜單",
+  title: "宇諾的點餐小工具",
   subtitle: "今日訂購、明日送達（週五訂購為下週一送達）",
 
   // 3. 每日結單時間設定（24小時制）
@@ -15,7 +15,7 @@ const STORE_CONFIG = {
   cutoffMinute: 30,
 
   // 4. 超過結單時間的鎖單提示訊息
-  lateNotice: "已超過今日 12:30 結單時間，線上點餐已鎖定。如需加點，請直接至 503 班找當事小朋友加點喔！",
+  lateNotice: "已超過今日 12:30 結單時間，線上點餐已鎖定。如需加點，請直接至 503 班找宇諾加點喔！",
 
   // 5. 週末是否開放線上訂「下週一」的早餐？（false = 週末鎖單；true = 週末可訂下週一）
   allowWeekendOrder: false,
