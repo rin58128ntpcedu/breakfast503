@@ -4,7 +4,7 @@
 
 const STORE_CONFIG = {
   // 1. 部署完 Google Apps Script 後，把「網頁應用程式網址」貼在這裡
-  gasUrl: "請貼上你的_GAS_部署網址",
+  gasUrl: "https://script.google.com/macros/s/AKfycbwc5EjbiO6l9FdF6hplUrimNsX8k-GtvNpZ04IPL-3bWe9-UV09lWVp9-2rJi3e32iZYQ/exec",
 
   // 2. 網頁標題與副標題
   title: "晨間早餐代訂點菜單",
@@ -22,7 +22,7 @@ const STORE_CONFIG = {
   weekendNotice: "假日暫停線上點餐，請於上課日 12:30 前訂購，或直接至 503 班洽詢。",
 
   // 6. 測試開關：如果妳在 12:30 之後要自己測試下單，先改成 true，測完記得改回 false！
-  debugIgnoreCutoff: false
+  debugIgnoreCutoff: true
 };
 
 // ==========================================
