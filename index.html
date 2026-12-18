@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>晨間早餐代訂點菜單</title>
+  <link rel="stylesheet" href="variables.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="slip-container">
+    <!-- 頂部表頭 -->
+    <header class="slip-header">
+      <div class="header-top">
+        <span class="slip-tag">校園代訂專用</span>
+        <span class="cutoff-badge" id="cutoffBadge">每日 12:30 結單</span>
+      </div>
+      <h1 id="storeTitle">晨間早餐代訂點菜單</h1>
+      <p class="subtitle" id="storeSubtitle"></p>
+
+      <!-- 取餐日期顯示條 -->
+      <div class="delivery-banner" id="deliveryBanner">
+        <span class="delivery-label">預計送達日</span>
+        <strong class="delivery-date" id="deliveryDateText">計算中...</strong>
+      </div>
+    </header>
+
+    <!-- 超過結單時間的鎖單公告（預設隱藏） -->
+    <section class="locked-alert hidden" id="lockedAlert" role="alert">
+      <div class="locked-stamp">已結單</div>
+      <p id="lockedMessage"></p>
+    </section>
+
+    <!-- 訂購人資料區 -->
+    <section class="customer-section">
+      <h2 class="section-title">01 / 訂購資訊</h2>
+      <div class="form-grid">
+        <div class="field">
+          <label for="teacherName">稱呼 <span class="req">*</span></label>
+          <input
+            type="text"
+            id="teacherName"
+            placeholder="例如：陳老師、林主任"
+            autocomplete="name"
+          />
+        </div>
+        <div class="field">
+          <label for="location">辦公室／教室位置 <span class="req">*</span></label>
+          <input
+            type="text"
+            id="location"
+            placeholder="例如：503、科任辦公室、204教室"
+          />
+        </div>
+        <div class="field field-full">
+          <label for="orderNote">備註（選填）</label>
+          <input
+            type="text"
+            id="orderNote"
+            placeholder="例如：飲料要溫的、不需要塑膠袋..."
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 菜單點選區（由 main.js 讀取 data.js 自動產生） -->
+    <section class="menu-section">
+      <h2 class="section-title">02 / 勾選餐點</h2>
+      <div id="menuContainer"></div>
+    </section>
+
+    <footer class="slip-footer">
+      <p>點餐系統僅供校內師生便利訂購使用｜修改或加點請洽 503 班</p>
+    </footer>
+  </div>
+
+  <!-- 底部固定結帳條 -->
+  <div class="checkout-bar">
+    <div class="checkout-inner">
+      <div class="checkout-summary">
+        <span class="summary-count">已選 <strong id="totalCount">0</strong> 項</span>
+        <span class="summary-price">合計 <strong>NT$ <span id="totalPrice">0</span></strong></span>
+      </div>
+      <button type="button" class="submit-btn" id="submitBtn">送出訂單</button>
+    </div>
+  </div>
+
+  <!-- 送出成功回執視窗 -->
+  <div class="modal-backdrop hidden" id="receiptModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span class="stamp-ok">訂購成功</span>
+        <h3>已收到您的早餐訂單</h3>
+      </div>
+      <div class="receipt-body" id="receiptContent"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="copyReceiptBtn">複製明細留存</button>
+        <button type="button" class="btn-primary" id="closeModalBtn">完成</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
